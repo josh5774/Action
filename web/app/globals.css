@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --action-primary: #185FA5;
+  --action-background: #f3f2ef;
+  --action-card: #ffffff;
+  --action-border: #e0e0e0;
+  --action-muted: #666666;
+}
+
+body {
+  background-color: var(--action-background);
+  color: #1a1a1a;
+}
